@@ -767,6 +767,11 @@ public enum PensionFundSchemeIdentifierV2 {
 		this.categorization = categorization;
 	}
 
+	private PensionFundSchemeIdentifierV2() {
+
+		// TODO : remove this constructor and implement this class in correctly framed way
+	}
+
 	@JsonProperty
 	public String getId() {
 
