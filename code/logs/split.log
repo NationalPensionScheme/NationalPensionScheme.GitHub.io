@@ -538,7 +538,9 @@ target file name: nav-data/scheme/SM001022.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -546,7 +548,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001022-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -559,7 +563,9 @@ target file name: nav-data/scheme/SM001023.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -567,7 +573,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001023-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -580,7 +588,9 @@ target file name: nav-data/scheme/SM001024.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -588,7 +598,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001024-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -601,7 +613,9 @@ target file name: nav-data/scheme/SM001025.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -609,7 +623,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001025-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -622,7 +638,9 @@ target file name: nav-data/scheme/SM001026.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -630,7 +648,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001026-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -643,7 +663,9 @@ target file name: nav-data/scheme/SM001027.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -651,7 +673,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001027-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -664,7 +688,9 @@ target file name: nav-data/scheme/SM001028.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -672,7 +698,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001028-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -685,7 +713,9 @@ target file name: nav-data/scheme/SM001029.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -693,7 +723,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001029-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -706,7 +738,9 @@ target file name: nav-data/scheme/SM001030.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -714,7 +748,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001030-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -727,7 +763,9 @@ target file name: nav-data/scheme/SM001031.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -735,7 +773,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001031-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -748,13 +788,59 @@ target file name: nav-data/scheme/SM001032.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM001032-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM001033
+
+temp target file name: nav-data/scheme/SM001033.csv.tmp
+target file name: nav-data/scheme/SM001033.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM001033-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM001034
+
+temp target file name: nav-data/scheme/SM001034.csv.tmp
+target file name: nav-data/scheme/SM001034.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM001034-min.csv
 
 target min file exists: false
 
@@ -1344,7 +1430,9 @@ target file name: nav-data/scheme/SM002024.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1352,7 +1440,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002024-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1365,7 +1455,9 @@ target file name: nav-data/scheme/SM002025.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1373,7 +1465,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002025-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1386,7 +1480,9 @@ target file name: nav-data/scheme/SM002026.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1394,7 +1490,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002026-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1407,7 +1505,9 @@ target file name: nav-data/scheme/SM002027.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1415,7 +1515,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002027-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1428,7 +1530,9 @@ target file name: nav-data/scheme/SM002028.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1436,7 +1540,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002028-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1449,7 +1555,9 @@ target file name: nav-data/scheme/SM002029.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1457,7 +1565,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002029-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1470,7 +1580,9 @@ target file name: nav-data/scheme/SM002030.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1478,7 +1590,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002030-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1491,7 +1605,9 @@ target file name: nav-data/scheme/SM002031.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1499,7 +1615,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002031-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1512,7 +1630,9 @@ target file name: nav-data/scheme/SM002032.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1520,7 +1640,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002032-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1533,7 +1655,9 @@ target file name: nav-data/scheme/SM002033.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -1541,7 +1665,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002033-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -1554,13 +1680,59 @@ target file name: nav-data/scheme/SM002034.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM002034-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM002035
+
+temp target file name: nav-data/scheme/SM002035.csv.tmp
+target file name: nav-data/scheme/SM002035.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM002035-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM002036
+
+temp target file name: nav-data/scheme/SM002036.csv.tmp
+target file name: nav-data/scheme/SM002036.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM002036-min.csv
 
 target min file exists: false
 
@@ -2100,7 +2272,9 @@ target file name: nav-data/scheme/SM003022.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2108,7 +2282,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003022-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2121,7 +2297,9 @@ target file name: nav-data/scheme/SM003023.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2129,7 +2307,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003023-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2142,7 +2322,9 @@ target file name: nav-data/scheme/SM003024.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2150,7 +2332,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003024-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2163,7 +2347,9 @@ target file name: nav-data/scheme/SM003025.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2171,7 +2357,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003025-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2184,7 +2372,9 @@ target file name: nav-data/scheme/SM003026.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2192,7 +2382,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003026-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2205,7 +2397,9 @@ target file name: nav-data/scheme/SM003027.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2213,7 +2407,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003027-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2226,7 +2422,9 @@ target file name: nav-data/scheme/SM003028.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2234,7 +2432,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003028-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2247,7 +2447,9 @@ target file name: nav-data/scheme/SM003029.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2255,7 +2457,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003029-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2268,7 +2472,9 @@ target file name: nav-data/scheme/SM003030.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2276,7 +2482,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003030-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2289,7 +2497,9 @@ target file name: nav-data/scheme/SM003031.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2297,7 +2507,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003031-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2310,13 +2522,59 @@ target file name: nav-data/scheme/SM003032.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM003032-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM003033
+
+temp target file name: nav-data/scheme/SM003033.csv.tmp
+target file name: nav-data/scheme/SM003033.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM003033-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM003034
+
+temp target file name: nav-data/scheme/SM003034.csv.tmp
+target file name: nav-data/scheme/SM003034.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM003034-min.csv
 
 target min file exists: false
 
@@ -2806,7 +3064,9 @@ target file name: nav-data/scheme/SM005013.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2814,7 +3074,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005013-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2827,7 +3089,9 @@ target file name: nav-data/scheme/SM005014.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2835,7 +3099,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005014-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2848,7 +3114,9 @@ target file name: nav-data/scheme/SM005015.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2856,7 +3124,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005015-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2869,7 +3139,9 @@ target file name: nav-data/scheme/SM005016.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2877,7 +3149,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005016-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2890,7 +3164,9 @@ target file name: nav-data/scheme/SM005017.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2898,7 +3174,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005017-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2911,7 +3189,9 @@ target file name: nav-data/scheme/SM005018.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2919,7 +3199,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005018-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2932,7 +3214,9 @@ target file name: nav-data/scheme/SM005019.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2940,7 +3224,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005019-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2953,7 +3239,9 @@ target file name: nav-data/scheme/SM005020.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2961,7 +3249,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005020-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2974,7 +3264,9 @@ target file name: nav-data/scheme/SM005021.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -2982,7 +3274,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005021-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -2995,13 +3289,101 @@ target file name: nav-data/scheme/SM005022.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM005022-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM005023
+
+temp target file name: nav-data/scheme/SM005023.csv.tmp
+target file name: nav-data/scheme/SM005023.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM005023-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM005024
+
+temp target file name: nav-data/scheme/SM005024.csv.tmp
+target file name: nav-data/scheme/SM005024.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM005024-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM005025
+
+temp target file name: nav-data/scheme/SM005025.csv.tmp
+target file name: nav-data/scheme/SM005025.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM005025-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM005026
+
+temp target file name: nav-data/scheme/SM005026.csv.tmp
+target file name: nav-data/scheme/SM005026.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM005026-min.csv
 
 target min file exists: false
 
@@ -3591,7 +3973,9 @@ target file name: nav-data/scheme/SM007015.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3599,7 +3983,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007015-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3612,7 +3998,9 @@ target file name: nav-data/scheme/SM007016.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3620,7 +4008,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007016-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3633,7 +4023,9 @@ target file name: nav-data/scheme/SM007017.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3641,7 +4033,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007017-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3654,7 +4048,9 @@ target file name: nav-data/scheme/SM007018.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3662,7 +4058,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007018-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3675,7 +4073,9 @@ target file name: nav-data/scheme/SM007019.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3683,7 +4083,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007019-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3696,7 +4098,9 @@ target file name: nav-data/scheme/SM007020.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3704,7 +4108,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007020-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3717,7 +4123,9 @@ target file name: nav-data/scheme/SM007021.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3725,7 +4133,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007021-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3738,7 +4148,9 @@ target file name: nav-data/scheme/SM007022.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3746,7 +4158,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007022-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3759,7 +4173,9 @@ target file name: nav-data/scheme/SM007023.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -3767,7 +4183,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007023-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -3780,13 +4198,59 @@ target file name: nav-data/scheme/SM007024.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM007024-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM007025
+
+temp target file name: nav-data/scheme/SM007025.csv.tmp
+target file name: nav-data/scheme/SM007025.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM007025-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM007026
+
+temp target file name: nav-data/scheme/SM007026.csv.tmp
+target file name: nav-data/scheme/SM007026.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM007026-min.csv
 
 target min file exists: false
 
@@ -4151,7 +4615,9 @@ target file name: nav-data/scheme/SM008015.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4159,7 +4625,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008015-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4172,7 +4640,9 @@ target file name: nav-data/scheme/SM008016.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4180,7 +4650,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008016-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4193,7 +4665,9 @@ target file name: nav-data/scheme/SM008017.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4201,7 +4675,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008017-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4214,7 +4690,9 @@ target file name: nav-data/scheme/SM008018.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4222,7 +4700,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008018-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4235,7 +4715,9 @@ target file name: nav-data/scheme/SM008019.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4243,7 +4725,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008019-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4256,7 +4740,9 @@ target file name: nav-data/scheme/SM008020.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4264,7 +4750,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008020-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4277,7 +4765,9 @@ target file name: nav-data/scheme/SM008021.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4285,7 +4775,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008021-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4298,7 +4790,9 @@ target file name: nav-data/scheme/SM008022.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4306,7 +4800,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008022-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4319,7 +4815,9 @@ target file name: nav-data/scheme/SM008023.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4327,7 +4825,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008023-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4340,13 +4840,59 @@ target file name: nav-data/scheme/SM008024.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM008024-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM008025
+
+temp target file name: nav-data/scheme/SM008025.csv.tmp
+target file name: nav-data/scheme/SM008025.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM008025-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM008026
+
+temp target file name: nav-data/scheme/SM008026.csv.tmp
+target file name: nav-data/scheme/SM008026.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM008026-min.csv
 
 target min file exists: false
 
@@ -4836,7 +5382,9 @@ target file name: nav-data/scheme/SM010013.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4844,7 +5392,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010013-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4857,7 +5407,9 @@ target file name: nav-data/scheme/SM010014.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4865,7 +5417,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010014-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4878,7 +5432,9 @@ target file name: nav-data/scheme/SM010015.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4886,7 +5442,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010015-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4899,7 +5457,9 @@ target file name: nav-data/scheme/SM010016.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4907,7 +5467,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010016-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4920,7 +5482,9 @@ target file name: nav-data/scheme/SM010017.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4928,7 +5492,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010017-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4941,7 +5507,9 @@ target file name: nav-data/scheme/SM010018.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4949,7 +5517,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010018-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4962,7 +5532,9 @@ target file name: nav-data/scheme/SM010019.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4970,7 +5542,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010019-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -4983,7 +5557,9 @@ target file name: nav-data/scheme/SM010020.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -4991,7 +5567,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010020-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5004,7 +5582,9 @@ target file name: nav-data/scheme/SM010021.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5012,7 +5592,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010021-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5025,13 +5607,59 @@ target file name: nav-data/scheme/SM010022.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM010022-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM010023
+
+temp target file name: nav-data/scheme/SM010023.csv.tmp
+target file name: nav-data/scheme/SM010023.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM010023-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM010024
+
+temp target file name: nav-data/scheme/SM010024.csv.tmp
+target file name: nav-data/scheme/SM010024.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM010024-min.csv
 
 target min file exists: false
 
@@ -5296,7 +5924,9 @@ target file name: nav-data/scheme/SM011011.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5304,7 +5934,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011011-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5317,7 +5949,9 @@ target file name: nav-data/scheme/SM011012.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5325,7 +5959,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011012-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5338,7 +5974,9 @@ target file name: nav-data/scheme/SM011013.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5346,7 +5984,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011013-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5359,7 +5999,9 @@ target file name: nav-data/scheme/SM011014.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5367,7 +6009,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011014-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5380,7 +6024,9 @@ target file name: nav-data/scheme/SM011015.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5388,7 +6034,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011015-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5401,7 +6049,9 @@ target file name: nav-data/scheme/SM011016.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5409,7 +6059,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011016-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5422,7 +6074,9 @@ target file name: nav-data/scheme/SM011017.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5430,7 +6084,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011017-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5443,7 +6099,9 @@ target file name: nav-data/scheme/SM011018.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5451,7 +6109,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011018-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5464,7 +6124,9 @@ target file name: nav-data/scheme/SM011019.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5472,7 +6134,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011019-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5485,7 +6149,9 @@ target file name: nav-data/scheme/SM011020.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5493,7 +6159,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011020-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5506,13 +6174,59 @@ target file name: nav-data/scheme/SM011021.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM011021-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM011022
+
+temp target file name: nav-data/scheme/SM011022.csv.tmp
+target file name: nav-data/scheme/SM011022.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM011022-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM011023
+
+temp target file name: nav-data/scheme/SM011023.csv.tmp
+target file name: nav-data/scheme/SM011023.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM011023-min.csv
 
 target min file exists: false
 
@@ -5977,7 +6691,9 @@ target file name: nav-data/scheme/SM013011.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -5985,7 +6701,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013011-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -5998,7 +6716,9 @@ target file name: nav-data/scheme/SM013012.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6006,7 +6726,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013012-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6019,7 +6741,9 @@ target file name: nav-data/scheme/SM013013.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6027,7 +6751,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013013-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6040,7 +6766,9 @@ target file name: nav-data/scheme/SM013014.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6048,7 +6776,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013014-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6061,7 +6791,9 @@ target file name: nav-data/scheme/SM013015.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6069,7 +6801,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013015-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6082,7 +6816,9 @@ target file name: nav-data/scheme/SM013016.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6090,7 +6826,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013016-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6103,7 +6841,9 @@ target file name: nav-data/scheme/SM013017.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6111,7 +6851,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013017-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6124,7 +6866,9 @@ target file name: nav-data/scheme/SM013018.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6132,7 +6876,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013018-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6145,7 +6891,9 @@ target file name: nav-data/scheme/SM013019.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6153,7 +6901,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013019-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6166,7 +6916,9 @@ target file name: nav-data/scheme/SM013020.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6174,7 +6926,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013020-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6187,13 +6941,59 @@ target file name: nav-data/scheme/SM013021.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM013021-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM013022
+
+temp target file name: nav-data/scheme/SM013022.csv.tmp
+target file name: nav-data/scheme/SM013022.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM013022-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM013023
+
+temp target file name: nav-data/scheme/SM013023.csv.tmp
+target file name: nav-data/scheme/SM013023.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM013023-min.csv
 
 target min file exists: false
 
@@ -6458,7 +7258,9 @@ target file name: nav-data/scheme/SM014011.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6466,7 +7268,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014011-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6479,7 +7283,9 @@ target file name: nav-data/scheme/SM014012.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6487,7 +7293,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014012-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6500,7 +7308,9 @@ target file name: nav-data/scheme/SM014013.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6508,7 +7318,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014013-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6521,7 +7333,9 @@ target file name: nav-data/scheme/SM014014.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6529,7 +7343,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014014-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6542,7 +7358,9 @@ target file name: nav-data/scheme/SM014015.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6550,7 +7368,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014015-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6563,7 +7383,9 @@ target file name: nav-data/scheme/SM014016.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6571,7 +7393,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014016-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6584,7 +7408,9 @@ target file name: nav-data/scheme/SM014017.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6592,7 +7418,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014017-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6605,7 +7433,9 @@ target file name: nav-data/scheme/SM014018.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6613,7 +7443,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014018-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6626,7 +7458,9 @@ target file name: nav-data/scheme/SM014019.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
@@ -6634,7 +7468,9 @@ extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014019-min.csv
 
-target min file exists: false
+target min file exists: true
+
+removing
 
 extracting scheme data columns in individual min file
 
@@ -6647,13 +7483,59 @@ target file name: nav-data/scheme/SM014020.csv
 
 temp target file exists: false
 
-target file exists: false
+target file exists: true
+
+removing
 
 writing the header
 
 extracting scheme data in individual file
 
 target min file name: nav-data/scheme/min/SM014020-min.csv
+
+target min file exists: true
+
+removing
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM014021
+
+temp target file name: nav-data/scheme/SM014021.csv.tmp
+target file name: nav-data/scheme/SM014021.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM014021-min.csv
+
+target min file exists: false
+
+extracting scheme data columns in individual min file
+
+__________________________________________________________________________________________________________________________
+
+line from input file: SM014022
+
+temp target file name: nav-data/scheme/SM014022.csv.tmp
+target file name: nav-data/scheme/SM014022.csv
+
+temp target file exists: false
+
+target file exists: false
+
+writing the header
+
+extracting scheme data in individual file
+
+target min file name: nav-data/scheme/min/SM014022-min.csv
 
 target min file exists: false
 
