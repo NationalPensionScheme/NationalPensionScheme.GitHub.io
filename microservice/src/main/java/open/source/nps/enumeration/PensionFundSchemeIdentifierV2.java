@@ -754,13 +754,13 @@ public enum PensionFundSchemeIdentifierV2 {
 	private PensionFundScheme scheme;
 	private ManagedCategorization categorization;
 
-	private PensionFundSchemeIdentifier(PensionFundManagerIdentifier managerId, PensionFundScheme scheme) {
+	private PensionFundSchemeIdentifierV2(PensionFundManagerIdentifier managerId, PensionFundScheme scheme) {
 
 		this.managerId = managerId;
 		this.scheme = scheme;
 	}
 
-	private PensionFundSchemeIdentifier(PensionFundManagerIdentifier managerId, PensionFundScheme scheme, ManagedCategorization categorization) {
+	private PensionFundSchemeIdentifierV2(PensionFundManagerIdentifier managerId, PensionFundScheme scheme, ManagedCategorization categorization) {
 
 		this.managerId = managerId;
 		this.scheme = scheme;
